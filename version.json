@@ -2,6 +2,6 @@
   "version": "1.1.0",
   "versionCode": 2,
   "changelog": "Historial de intervenciones, catálogo de 51 productos con búsqueda, detección de duplicados en inventario y mejoras visuales en la navegación.",
-  "apkUrl": "https://github.com/Fakuuu/kargo-releases/releases/latest/download/kargo.apk",
+  "apkUrl": "https://kargo-app.netlify.app/kargo.apk",
   "forceUpdate": false
 }
